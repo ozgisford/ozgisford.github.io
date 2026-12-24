@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兔费特级牲片_兔肉切片工艺_真空锁鲜兔肉制品</title>
+<meta name="description" content="兔费特级牲片专注兔肉精细化切片工艺，提供真空锁鲜兔肉制品，从选材、排酸到分级包装全程可追溯，适合家庭烹饪与餐饮供应。">
+<meta name="keywords" content="兔费特级牲片,兔肉切片,真空锁鲜兔肉,兔肉制品">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="canonical" href="https://www.tufei-shipian.example/">
+<meta property="og:title" content="兔费特级牲片_兔肉切片工艺_真空锁鲜兔肉制品">
+<meta property="og:description" content="兔费特级牲片专注兔肉精细化切片工艺，真空锁鲜，全程可追溯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#134b3d;
+  --brand-light:#e6f2ee;
+  --accent:#c8794a;
+  --ink:#1c2b28;
+  --muted:#5c6f6a;
+  --line:#dbe6e2;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,60,50,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+
+/* ===== 顶部 ===== */
+header.site-head{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  flex:0 0 auto;
+}
+nav.main-nav{margin-left:auto;}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+nav.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  font-size:.92rem;color:var(--muted);transition:.22s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{
+  background:var(--brand-light);color:var(--brand-deep);outline:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);
+  border:1px solid var(--line);border-radius:9px;padding:.45rem .7rem;
+  color:var(--brand-deep);font-size:.9rem;
+}
+
+/* ===== HERO ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,#dcf0e9 0%,transparent 62%),
+    radial-gradient(700px 380px at 100% 0%,#f4e7dc 0%,transparent 58%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2rem,6vw,4.2rem) 1.2rem clamp(2rem,5vw,3.4rem);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);
+  align-items:center;
+}
+.hero-eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-light);
+  padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.7rem,4.4vw,2.8rem);
+  line-height:1.28;margin:0 0 1rem;color:var(--brand-deep);
+  letter-spacing:.01em;
+}
+h1 span{color:var(--accent);}
+.hero p.lead{
+  font-size:clamp(.95rem,1.6vw,1.06rem);color:var(--muted);margin:0 0 1.5rem;
+  max-width:44em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:11px;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.24);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-light);outline:none;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;max-width:26rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .8rem;text-align:center;
+}
+.stat b{display:block;font-size:1.16rem;color:var(--brand);}
+.stat small{color:var(--muted);font-size:.76rem;letter-spacing:.02em;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ===== 通用 section ===== */
+section{padding:clamp(2.2rem,5vw,4rem) 1.2rem;}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.wrap{max-width:1180px;margin:0 auto;}
+.sec-head{max-width:60em;margin-bottom:1.8rem;}
+.sec-head .kicker{
+  font-size:.76rem;letter-spacing:.14em;color:var(--accent);
+  font-weight:700;text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,3vw,1.9rem);margin:.4rem 0 .7rem;color:var(--brand-deep);
+  line-height:1.35;
+}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem;}
+
+/* 网格 */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7ddd5;
+}
+.card h3{font-size:1.06rem;margin:.6rem 0 .5rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--muted);font-size:.92rem;}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-size:1.15rem;font-weight:800;
+}
+
+/* 特色图文 */
+.feature-split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;
+}
+.feature-split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.feature-split figure img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.65rem;color:var(--muted);font-size:.95rem;}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  color:var(--brand);font-weight:800;
+}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:99px;
+  padding:.42rem 1rem;font-size:.86rem;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{
+  background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;}
+.search-row input{
+  flex:1 1 16rem;min-width:0;
+  padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.93rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand-light);border-color:var(--brand);}
+.product-card{display:flex;flex-direction:column;}
+.product-media{border-radius:12px;overflow:hidden;background:var(--brand-light);margin:-.2rem -.2rem .8rem;}
+.product-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.product-tag{
+  display:inline-block;font-size:.72rem;letter-spacing:.06em;
+  color:var(--brand-deep);background:var(--brand-light);border-radius:6px;
+  padding:.15rem .5rem;margin-bottom:.5rem;
+}
+.product-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;padding-top:.8rem;border-top:1px dashed var(--line);}
+.price{color:var(--accent);font-weight:700;font-size:.98rem;}
+.like-btn,.fav-btn{
+  background:var(--brand-light);border:1px solid var(--line);border-radius:9px;
+  padding:.32rem .72rem;font-size:.82rem;color:var(--brand-deep);transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);}
+.like-btn[data-liked="true"]{background:#fdeee3;border-color:var(--accent);color:var(--accent);}
+.fav-btn[data-saved="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.actions-inline{display:flex;gap:.5rem;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:#fff;display:none;
+}
+
+/* 数据/流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+}
+.step .num{
+  font-size:1.6rem;font-weight:800;color:var(--brand-light);
+  -webkit-text-stroke:1px var(--brand);letter-spacing:.02em;
+}
+.step h3{font-size:.98rem;margin:.4rem 0 .35rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.88rem;color:var(--muted);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.2rem 1.05rem;transition:.2s;
+}
+details.faq[open]{border-color:#c7ddd5;box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--brand-deep);
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-size:.96rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"+";font-size:1.15rem;color:var(--accent);font-weight:700;transition:.2s;
+}
+details.faq[open] summary::after{content:"–";}
+details.faq p{margin:0 0 .95rem;color:var(--muted);font-size:.93rem;}
+
+/* 投稿/评论区 */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;
+}
+.newsletter-form{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.newsletter-form input{
+  flex:1 1 15rem;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font:inherit;
+}
+.newsletter-form input:focus{outline:2px solid var(--brand-light);border-color:var(--brand);}
+
+/* 页脚 */
+footer.site-foot{
+  background:var(--brand-deep);color:#d8ece6;padding:2.4rem 1.2rem 1.4rem;margin-top:0;
+}
+.foot-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.foot-inner h4{margin:0 0 .8rem;font-size:.95rem;color:#fff;letter-spacing:.04em;}
+.foot-inner ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.foot-inner a{color:#bcdcd3;font-size:.88rem;transition:.2s;}
+.foot-inner a:hover,.foot-inner a:focus-visible{color:#fff;text-decoration:underline;outline:none;}
+.foot-brand p{font-size:.88rem;color:#a9c9c0;margin:.6rem 0 0;max-width:32em;}
+.foot-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-size:.8rem;color:#8fb3aa;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 浮动元素 */
+.fab{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:120;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);box-shadow:var(--shadow);
+  display:grid;place-items:center;font-size:1rem;transition:.22s;
+}
+.fab button:hover,.fab button:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand);outline:none;}
+.fab button.hidden{opacity:0;pointer-events:none;transform:translateY(8px);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.62rem 1.15rem;border-radius:10px;
+  font-size:.86rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.28s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:300;display:none;
+  background:rgba(19,75,61,.42);padding:1.2rem;overflow:auto;
+}
+.modal.open{display:grid;place-items:center;}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:420px;width:100%;
+  padding:1.4rem;box-shadow:0 18px 48px rgba(0,0,0,.18);border:1px solid var(--line);
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.1rem;}
+.modal-box p{color:var(--muted);font-size:.92rem;margin:0 0 1rem;}
+.modal-box .row{display:flex;gap:.6rem;justify-content:flex-end;}
+.modal-box button{
+  padding:.55rem 1.05rem;border-radius:9px;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:.9rem;
+}
+.modal-box button.primary{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-stats{max-width:none;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .foot-inner{grid-template-columns:1fr 1fr;}
+  .foot-brand{grid-column:1/-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1.2rem 1rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{padding:.6rem .7rem;font-size:.95rem;}
+  .head-inner{position:relative;flex-wrap:wrap;}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+  .feature-split{grid-template-columns:1fr;}
+  .feature-split .reverse{order:-1;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem;}
+  .stat b{font-size:1rem;}
+  .foot-inner{grid-template-columns:1fr;}
+  .fab button{width:42px;height:42px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"兔费特级牲片",
+  "url":"https://www.tufei-shipian.example/",
+  "description":"兔费特级牲片专注兔肉精细化切片工艺，提供真空锁鲜兔肉制品，全程可追溯。",
+  "foundingDate":"2016",
+  "areaServed":"中国大陆",
+  "slogan":"精细切片，锁住兔肉本味",
+  "makesOffer":{
+    "@type":"Offer",
+    "itemOffered":{
+      "@type":"Product",
+      "name":"兔费特级牲片",
+      "category":"兔肉切片制品"
+    }
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="head-inner">
+    <a href="#top" class="logo" aria-label="兔费特级牲片 首页">
+      <span class="dot" aria-hidden="true"></span>兔费特级牲片
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌与工艺</a></li>
+        <li><a href="#products">切片系列</a></li>
+        <li><a href="#process">生产流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">特级牲片 · 精细工艺</span>
+        <h1>兔费特级牲片，把<span>兔肉切片</span>做得更讲究</h1>
+        <p class="lead">兔费特级牲片以标准化的兔肉切片工艺为核心，从原料排酸、部位分级到真空锁鲜包装，每一道环节都围绕“细、匀、鲜”展开。无论家常快炒、火锅涮煮，还是餐饮后厨的批量出品，都能稳定获得一致的口感与出品率。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看切片系列</a>
+          <a class="btn btn-ghost" href="#about">了解工艺流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3mm</b><small>均匀切片厚度</small></div>
+          <div class="stat"><b>-18℃</b><small>冷链锁鲜存储</small></div>
+          <div class="stat"><b>12道</b><small>品控检测节点</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=1000&q=80" alt="兔费特级牲片整齐码放的真空锁鲜兔肉切片展示" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About &amp; Craft</span>
+        <h2>兔费特级牲片：以切片精度定义兔肉品质</h2>
+        <p>兔肉纤维细、含水量高，切片的厚薄与纹理走向直接决定烹饪后的嫩度。兔费特级牲片把“切片”当作一门独立的工艺来打磨，让每一片兔肉都具备可复现的稳定性。</p>
+      </div>
+      <div class="feature-split">
+        <figure class="reverse">
+          <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=80" alt="兔费特级牲片车间内低温环境下进行兔肉切片作业" loading="lazy">
+        </figure>
+        <div>
+          <h3>严选原料，从养殖端开始分级</h3>
+          <ul class="check-list">
+            <li>原料兔经统一饲养周期管理，胴体重量区间稳定，避免批次差异。</li>
+            <li>低温排酸处理后再进入分割环节，减少肉汁流失，保留兔肉清鲜风味。</li>
+            <li>按后腿、里脊、肩胛等部位分别取料，兔费特级牲片的每一条切片线都对应固定部位。</li>
+            <li>切片厚度、长度与边角修整采用统一标准，减少烹饪时生熟不均的情况。</li>
+            <li>成片经视觉复检与称重复核后进入真空锁鲜工序，信息全程可追溯。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:2.2rem;">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">细</div>
+          <h3>切片细腻，锁住肉汁</h3>
+          <p>兔费特级牲片坚持薄而完整，切片断面平整，受热均匀，快炒不易柴，涮煮不易散。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">匀</div>
+          <h3>厚薄一致，出品可控</h3>
+          <p>标准化切片让后厨备餐时间缩短，同一道菜在不同批次之间保持稳定口感与卖相。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">鲜</div>
+          <h3>真空锁鲜，冷链直达</h3>
+          <p>从生产线到配送全程低温衔接，兔费特级牲片在到货时仍保持紧实弹润的肌理状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Product Line</span>
+        <h2>兔费特级牲片切片系列一览</h2>
+        <p>按用途与部位划分，覆盖家庭烹饪与餐饮供应场景。使用下方搜索与标签筛选，可快速定位合适的兔肉切片规格。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索兔肉切片系列</label>
+        <input id="searchInput" type="search" placeholder="搜索：里脊、火锅、快炒、真空装……" autocomplete="off">
+        <button class="btn btn-ghost" type="button" id="clearSearch">清空</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="产品标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="家庭" aria-pressed="false">家庭装</button>
+        <button class="chip" data-tag="餐饮" aria-pressed="false">餐饮供应</button>
+        <button class="chip" data-tag="火锅" aria-pressed="false">火锅涮煮</button>
+        <button class="chip" data-tag="快炒" aria-pressed="false">快炒</button>
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+
+        <article class="card product-card" data-tags="家庭 快炒" data-name="特级里脊薄片">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1602470520998-f4a52199a3d6?auto=format&fit=crop&w=700&q=80" alt="兔费特级里脊薄片真空包装，切片薄而完整" loading="lazy">
+          </div>
+          <span class="product-tag">家庭装 · 快炒</span>
+          <h3>特级里脊薄片</h3>
+          <p>取兔里脊精华部位，薄片规格适合蒜香快炒与低温慢煎，肉质细嫩，回甘明显。</p>
+          <div class="product-meta">
+            <span class="price">约 300g / 袋</span>
+            <span class="actions-inline">
+              <button class="like-btn" type="button" data-liked="false" data-base="126">❤ <span class="like-num">126</span></button>
+              <button class="fav-btn" type="button" data-saved="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="家庭 火锅" data-name="后腿火锅卷片">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="兔费特级后腿火锅卷片摆盘，适合涮煮" loading="lazy">
+          </div>
+          <span class="product-tag">家庭装 · 火锅</span>
+          <h3>后腿火锅卷片</h3>
+          <p>后腿肉纤维紧实，卷片形态入锅不散，涮煮数秒即可入口，适合清汤与番茄锅底。</p>
+          <div class="product-meta">
+            <span class="price">约 350g / 袋</span>
+            <span class="actions-inline">
+              <button class="like-btn" type="button" data-liked="false" data-base="98">❤ <span class="like-num">98</span></button>
+              <button class="fav-btn" type="button" data-saved="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="餐饮 快炒" data-name="餐饮级匀切牲片">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1553163147-622ab57be1c7?auto=format&fit=crop&w=700&q=80" alt="兔费餐饮级匀切牲片大包装，供后厨批量备餐" loading="lazy">
+          </div>
+          <span class="product-tag">餐饮供应 · 快炒</span>
+          <h3>餐饮级匀切牲片</h3>
+          <p>面向餐饮后厨的大包装规格，切片厚薄一致，便于按份定量，出餐效率稳定。</p>
+          <div class="product-meta">
+            <span class="price">约 1kg / 袋</span>
+            <span class="actions-inline">
+              <button class="like-btn" type="button" data-liked="false" data-base="74">❤ <span class="like-num">74</span></button>
+              <button class="fav-btn" type="button" data-saved="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="家庭 火锅" data-name="清汤涮煮薄片">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=80" alt="兔费清汤涮煮薄片搭配菌菇，展示兔肉切片形态" loading="lazy">
+          </div>
+          <span class="product-tag">家庭装 · 火锅</span>
+          <h3>清汤涮煮薄片</h3>
+          <p>薄度控制更轻，适合清汤锅底与家庭小火锅，入口即散出兔肉本身的清甜。</p>
+          <div class="product-meta">
+            <span class="price">约 280g / 袋</span>
+            <span class="actions-inline">
+              <button class="like-btn" type="button" data-liked="false" data-base="112">❤ <span class="like-num">112</span></button>
+              <button class="fav-btn" type="button" data-saved="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="餐饮 火锅" data-name="餐饮火锅双拼装">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=700&q=80" alt="兔费餐饮火锅双拼装兔肉切片，分层摆放便于取用" loading="lazy">
+          </div>
+          <span class="product-tag">餐饮供应 · 火锅</span>
+          <h3>餐饮火锅双拼装</h3>
+          <p>两种部位切片组合供应，兼顾涮煮嫩度与咀嚼感，适合门店套餐与自助台使用。</p>
+          <div class="product-meta">
+            <span class="price">约 2kg / 箱</span>
+            <span class="actions-inline">
+              <button class="like-btn" type="button" data-liked="false" data-base="63">❤ <span class="like-num">63</span></button>
+              <button class="fav-btn" type="button" data-saved="false">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip">没有找到匹配的兔肉切片系列，请更换关键词或切换标签。</div>
+      </div>
+
+      <div class="panel" style="margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;">
+        <p style="margin:0;color:var(--muted);font-size:.92rem;">想留存本页以便回看？复制链接分享给同事或厨房伙伴。</p>
+        <button class="btn btn-ghost" type="button" id="copyBtn">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Production Process</span>
+        <h2>从排酸到锁鲜：兔费特级牲片的四段工序</h2>
+        <p>切片质量不是单一环节决定的，而是四段工序相互配合的结果。以下为兔费特级牲片公开的工艺节点说明。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">01</div>
+          <h3>原料验收与排酸</h3>
+          <p>胴体按重量与部位分级入档，低温排酸后再进入分割线，减少肌纤维收缩带来的汁水流失。</p>
+        </article>
+        <article class="step">
+          <div class="num">02</div>
+          <h3>部位分割与修整</h3>
+          <p>逐一剔除筋膜与碎骨，按里脊、后腿、肩胛等部位分线处理，为后续均匀切片打基础。</p>
+        </article>
+        <article class="step">
+          <div class="num">03</div>
+          <h3>恒温切片与复检</h3>
+          <p>在低温环境下完成切片，控制切片厚度与长度；成片经视觉复检与称重复核后流转。</p>
+        </article>
+        <article class="step">
+          <div class="num">04</div>
+          <h3>真空锁鲜与冷链</h3>
+          <p>真空封袋后进入冷链环节，标注批次与生产信息，实现兔费特级牲片从车间到餐桌的可追溯。</p>
+        </article>
+      </div>
+
+      <div class="feature-split" style="margin-top:2.4rem;">
+        <div>
+          <h3>切片背后的细节，决定餐桌上的口感</h3>
+          <p style="color:var(--muted);font-size:.95rem;">兔肉肌纤维细密、结缔组织少，对切片角度与厚度的敏感度高于常见畜禽肉。兔费特级牲片在工艺上统一了切片纹理走向，让肉片在受热时尽可能同步收缩，避免局部过熟。这也是同款兔肉切片在不同厨房条件下仍能保持一致的嫩度的原因。</p>
+          <p style="color:var(--muted);font-size:.95rem;">对餐饮用户而言，规格统一意味着备餐工作量下降、损耗率降低；对家庭用户而言，切片规整让烹饪时间更可控，第一次做兔肉菜也能稳定发挥。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="兔费特级牲片切片后复检环节，成片排列整齐" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于兔费特级牲片的常见问题</h2>
+        <p>整理贴肉切线、解冻与存储等高频问题，帮助你在使用切片产品时少走弯路。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>兔费特级牲片收到后应该怎么保存？</summary>
+          <p>建议在 -18℃ 冷冻保存，冷藏条件下请于 24 小时内使用完毕。真空包装未破损时，切片在冷冻状态下可保持较佳的肌理与风味稳定性。</p>
+        </details>
+        <details class="faq">
+          <summary>切片解冻需要注意什么？</summary>
+          <p>推荐带包装在冷藏室缓慢解冻，或直接冷冻状态下入锅快炒。避免高温复热或反复冻融，否则兔肉切片容易失去弹性、渗汁增多。</p>
+        </details>
+        <details class="faq">
+          <summary>不同切片系列该如何选择？</summary>
+          <p>里脊薄片更适合快炒与煎制，后腿卷片适合火锅涮煮；餐饮客户可优先选择大包装匀切规格，便于按份定量出品。</p>
+        </details>
+        <details class="faq">
+          <summary>产品是否支持批量供应与批次追溯？</summary>
+          <p>支持。兔费特级牲片按批次标注生产信息，餐饮渠道可按需申请批次记录查询，便于门店内部留档管理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2>获取兔费特级牲片供应方案</h2>
+        <p>留下联系方式或直接致电，我们将根据你的用途与用量，推荐合适的兔肉切片规格与配送方式。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="panel">
+          <h3 style="margin-top:0;color:var(--brand-deep);font-size:1.05rem;">留下需求，等待回访</h3>
+          <p style="color:var(--muted);font-size:.93rem;">填写后我们会通过你提供的手机号联系你，沟通用量、区域与配送安排。</p>
+          <form class="newsletter-form" id="contactForm">
+            <label for="phoneInput" style="position:absolute;left:-9999px;">手机号</label>
+            <input id="phoneInput" type="tel" placeholder="请输入手机号" inputmode="numeric" autocomplete="tel" required>
+            <button class="btn btn-primary" type="submit">提交需求</button>
+          </form>
+          <p id="formTip" style="font-size:.86rem;color:var(--brand);margin:.8rem 0 0;min-height:1.2em;"></p>
+        </div>
+        <div class="panel">
+          <h3 style="margin-top:0;color:var(--brand-deep);font-size:1.05rem;">服务信息</h3>
+          <ul class="check-list" style="margin-top:.4rem;">
+            <li>服务时间：周一至周六 08:30—18:00</li>
+            <li>配送方式：冷链干线 + 区域城配</li>
+            <li>适用场景：家庭烹饪、餐饮后厨、食材配送商</li>
+            <li>产品咨询：兔费特级牲片客服中心</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <h4>兔费特级牲片</h4>
+      <p>以标准化兔肉切片工艺为核心，提供真空锁鲜兔肉制品。从原料分级到冷链配送，用可追溯的流程守住兔肉的细与鲜。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#about">品牌与工艺</a></li>
+        <li><a href="#products">切片系列</a></li>
+        <li><a href="#process">生产流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>相关关键词</h4>
+      <ul>
+        <li><a href="#products">兔肉切片工艺</a></li>
+        <li><a href="#products">真空锁鲜兔肉</a></li>
+        <li><a href="#products">火锅兔肉薄片</a></li>
+        <li><a href="#contact">兔肉制品供应</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 兔费特级牲片 · 保留所有权利</span>
+    <span>兔费特级牲片 · 兔肉切片 · 真空锁鲜</span>
+  </div>
+</footer>
+
+<div class="fab">
+  <button type="button" id="backTop" aria-label="回到顶部" class="hidden">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">感谢你的关注</h3>
+    <p id="modalText">我们已收到你的需求，稍后将由兔费特级牲片客服与你联系。</p>
+    <div class="row">
+      <button type="button" class="primary" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = (card.textContent || '').toLowerCase();
+      var matchKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    activeTag = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-tag') === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    searchInput.focus();
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var numEl = btn.querySelector('.like-num');
+      var next = base + (liked ? 0 : 1);
+      btn.setAttribute('data-liked', liked ? 'false' : 'true');
+      numEl.textContent = next;
+      showToast(liked ? '已取消点赞' : '已点赞，感谢支持兔费特级牲片');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('data-saved') === 'true';
+      btn.setAttribute('data-saved', saved ? 'false' : 'true');
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.textContent = '已复制 ✓';
+      showToast('页面链接已复制到剪贴板');
+      setTimeout(function(){ copyBtn.textContent = '复制页面链接'; }, 2000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('contactForm');
+  var phoneInput = document.getElementById('phoneInput');
+  var formTip = document.getElementById('formTip');
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (phoneInput.value || '').replace(/\s+/g,'');
+    if(!/^1[3-9]\d{9}$/.test(val)){
+      formTip.textContent = '请输入正确的 11 位手机号。';
+      formTip.style.color = '#b4502f';
+      phoneInput.focus();
+      return;
+    }
+    formTip.textContent = '提交成功，客服将尽快与你联系。';
+    formTip.style.color = 'var(--brand)';
+    modal.classList.add('open');
+    modalClose.focus();
+    phoneInput.value = '';
+  });
+  function closeModal(){ modal.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) backTop.classList.remove('hidden');
+    else backTop.classList.add('hidden');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
